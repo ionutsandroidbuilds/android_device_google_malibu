@@ -51,6 +51,7 @@ ro.gms.dck.se_capability=1
 
 # Display
 debug.hwc.m2m_cfg=single_layer:true,gca_only:true,tile:false,buffer_prealloc:true
+persist.sys.sf.color_saturation=1.0
 ro.vendor.ddk.set.afbc=1
 ro.vendor.display.ambience.enable=true
 ro.vendor.display.ambience.idle_timeout_ms=100
