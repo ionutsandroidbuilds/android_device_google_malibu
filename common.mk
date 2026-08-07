@@ -342,10 +342,6 @@ PRODUCT_PACKAGES += \
     FrameworkResOverlayProductMalibu \
     FrameworkResOverlayVendorMalibu \
     GazeOverlay \
-    GlanceableHubConfigOverlay \
-    GlanceableHubSettingsConfigOverlay \
-    GlanceableHubSettingsConfigOverlay2022 \
-    GlanceableHubSysuiConfigOverlay \
     GoogleConfigOverlay \
     GooglePermissionControllerSafetyCenterOverlay \
     ImsStackOverlayProductMalibu \
