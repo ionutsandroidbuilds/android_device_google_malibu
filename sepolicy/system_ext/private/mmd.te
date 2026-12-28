@@ -1,1 +1,5 @@
-allow mmd hal_power_server:memfd_file write;
+allow mmd {
+    app_zygote
+    hal_power_server
+    mediaswcodec
+}:memfd_file write;
